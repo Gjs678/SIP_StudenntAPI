@@ -1,0 +1,11 @@
+[
+  {
+    "id": "d0a8b341-97e1-43f4-b452-7563c842b7d9",
+    "name": "Alice",
+    "email": "alice@example.com",
+    "course": "Computer Science",
+    "year": 2,
+    "createdAt": "2026-03-18T03:37:24.813Z",
+    "updatedAt": "2026-03-18T03:37:24.813Z"
+  }
+]
